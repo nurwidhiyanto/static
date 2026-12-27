@@ -154,7 +154,7 @@
 	line-height: 1.65;
 	color: var(--gray-700);
 	margin: 20px 0;
-	white-space: pre-line;
+	white-space: normal;
 	font-family: var(--font-serif2);
 }
 
@@ -284,7 +284,7 @@
 	line-height: 1.7;
 	color: var(--gray-700);
 	margin: 0 0 20px 0;
-	white-space: pre-line;
+	/* white-space: pre-line; */
 	font-family: var(--font-serif2);
 	white-space: normal;
 }

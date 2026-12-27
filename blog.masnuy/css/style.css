@@ -672,7 +672,7 @@ a.hw-text:hover										{ text-decoration: underline; }
 
 /* currently status note
 -----------------------------*/
-.card--currently									{ padding: 20px 16px 16px 18px; }
+.card--currently, .card--tags								{ padding: 20px 16px 16px 18px; position: relative; }
 .currently-eyebrow									{ font-family: var(--font-serif); font-style: italic; font-size: 11px; color: var(--paper-ink-soft); margin-bottom: 6px; }
 .currently-title									{ font-size: 19px; font-weight: 800; line-height: 1.18; margin-bottom: 12px; }
 .currently-list										{ display: flex; flex-direction: column; gap: 9px; margin-bottom: 14px; }

@@ -6,7 +6,7 @@
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------*/
 .brand-prefix										{ color: var(--gray-500); font-weight: 600; }
 .blog-section-bar									{ align-items: center; margin-bottom: 40px; padding-bottom: 24px; }
-.blog-section-bar .section-bar-main .section-heading					{ font-size: 5em; }
+.blog-section-bar .section-bar-main .section-heading					{ font-size: 5em; white-space: nowrap; }
 .blog-section-bar-left									{ display: flex; flex-direction: column; gap: 10px; min-width: 0; flex: 1; }
 .blog-section-bar .section-bar-mid.site-description					{ margin-top: 2px; color: var(--color-text-primary); line-height: 1.35; }
 .blog-section-bar .paper-stamp								{ margin-top: -6px; }

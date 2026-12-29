@@ -240,7 +240,7 @@
 
 /* With featured image — add top padding to make room for the absolutely-positioned image */
 .post-single:has(.post-content img.featured-image) {
-	padding-top: calc(var(--featured-h, 206px) - 7%);
+	padding-top: calc(var(--featured-h) + 5%);
 	position: relative;
 }
 /* The featured image itself — absolute positioned, overlapping the header */

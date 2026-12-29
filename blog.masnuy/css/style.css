@@ -875,6 +875,7 @@ a.hw-text:hover										{ text-decoration: underline; }
 .about-bucket li strong									{ font-family: var(--font-display); font-weight: 800; color: var(--color-text-primary); }
 .about-inline-quote									{ font-family: var(--font-serif); font-style: italic; font-size: 14px; line-height: 1.5; color: var(--gray-666); padding: 12px 0 2px 14px; border-left: 2px dashed rgba(24, 25, 31, 0.28); }
 .about-polaroids									{ display: grid; grid-template-columns: 1fr; gap: 22px; }
+
 /* .about-story-flex .about-polaroids							{ display: flex; grid-template-columns: 1fr; gap: 22px; } */
 .polaroids--inline									{ display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; }
 .about-polaroids .card--polaroid:nth-child(odd)						{ transform: rotate(-1.2deg); }

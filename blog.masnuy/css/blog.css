@@ -131,8 +131,8 @@ body.list .blog-layout:has(.post-single)				{ grid-template-columns: 1fr; }
 
 /* Comments Section (Cusdis)
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------*/
-.comments-card										{ margin-top: 26px; padding: 24px 28px; background-color: var(--paper-sheet); background-image: var(--note-glue), repeating-linear-gradient(180deg, transparent 0, transparent 23px, rgba(35, 76, 157, 0.06) 23px, rgba(35, 76, 157, 0.06) 24px); }
-.comments-card:hover									{ transform: none; box-shadow: var(--shadow-card); }
+.comments-card										{ margin-top: 26px; padding: 24px 28px;  }
+.comments-card:hover									{ transform: none;  }
 .comments-heading									{ font-family: var(--font-display); font-size: 16px; font-weight: 800; margin-bottom: 14px; color: var(--color-text-primary); }
 
 /* Sidebar & Search

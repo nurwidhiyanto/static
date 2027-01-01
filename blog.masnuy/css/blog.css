@@ -61,24 +61,31 @@
 
 /* Page
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------*/
-/* ============ HELLO MY NAME IS NAMETAG (inside .post-content) ============ */
-.post-content figure.post-nametag							{ float: right; width: min(220px, 48%); margin: 4px 0 18px 22px; padding: 8px 8px 10px; background-color: var(--white); border: 1px solid rgba(24, 25, 31, 0.14); border-radius: 3px; box-shadow: var(--shadow-soft); transform: rotate(-1.6deg); transition: transform 0.18s ease; position: relative; }
-.post-content figure.post-nametag:nth-of-type(odd),
-.post-content figure.post-nametag:nth-of-type(even)						{ transform: rotate(-1.6deg); }
-.post-content figure.post-nametag:hover								{ transform: rotate(0deg) translateY(-3px); box-shadow: var(--shadow-card-hover); }
-.post-content figure.post-nametag .card--nametag						{ position: relative; width: 100%; padding: 6px; background-color: var(--white); border-radius: 12px; box-shadow: 0 6px 12px -5px rgba(24, 25, 31, 0.2), 0 2px 4px rgba(24, 25, 31, 0.1); overflow: hidden; border: 1px solid rgba(24, 25, 31, 0.12); }
-.post-content figure.post-nametag .nametag-inner						{ display: flex; flex-direction: column; border-radius: 8px; overflow: hidden; background-color: var(--white); }
-.post-content figure.post-nametag .nametag-head							{ background-color: #d32f2f; color: var(--white); text-align: center; padding: 12px 8px 9px; }
-.post-content figure.post-nametag .nametag-hello						{ font-family: var(--font-display); font-size: 26px; font-weight: 900; letter-spacing: 0.02em; line-height: 0.95; text-transform: uppercase; color: var(--white); margin: 0 0 3px; }
-.post-content figure.post-nametag .nametag-sub							{ font-family: var(--font-primary); font-size: 11px; font-weight: 500; letter-spacing: 0.02em; color: rgba(255, 255, 255, 0.95); margin: 0; }
-.post-content figure.post-nametag .nametag-field						{ background-color: var(--white); border: 2px solid #d32f2f; border-top: none; border-radius: 0 0 6px 6px; padding: 14px 10px 12px; text-align: center; min-height: 74px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; }
-.post-content figure.post-nametag .nametag-name							{ font-family: var(--font-handwriting-1, var(--font-serif)); font-size: 19px; font-weight: 700; line-height: 1.15; color: var(--black); margin: 0; }
-.post-content figure.post-nametag .nametag-handle						{ font-family: var(--font-display); font-size: 8.5px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--paper-ink-soft); }
-.post-content figure.post-nametag .post-nametag-caption					{ position: static; left: auto; right: auto; bottom: auto; font-family: var(--font-serif); font-style: italic; font-size: 11.5px; font-weight: 500; line-height: 1.3; color: var(--gray-700); text-align: center; padding: 8px 4px 2px; }
+/* ============ STATIC PAGE AS SINGLE POST ============ */
+body.item .section--blog-post,
+body.list .section--blog-post:has(.post-single)				{ padding: 56px 30px 100px 112px; }
 
-/* Mobile: stack it, no float */
+/* Ensure static pages hide the sidebar if you want full-width */
+body.list .blog-layout:has(.post-single) .blog-sidebar			{ display: none; }
+body.list .blog-layout:has(.post-single)				{ grid-template-columns: 1fr; }
+
+/* ============ HELLO MY NAME IS NAMETAG (inside .post-content) ============ */
+.post-content figure.post-nametag					{ float: right; width: min(220px, 48%); margin: 4px 0 18px 22px; padding: 8px 8px 10px; background-color: var(--white); border: 1px solid rgba(24, 25, 31, 0.14); border-radius: 3px; box-shadow: var(--shadow-soft); transform: rotate(-1.6deg); transition: transform 0.18s ease; position: relative; }
+.post-content figure.post-nametag:nth-of-type(odd),
+.post-content figure.post-nametag:nth-of-type(even)			{ transform: rotate(-1.6deg); }
+.post-content figure.post-nametag:hover					{ transform: rotate(0deg) translateY(-3px); box-shadow: var(--shadow-card-hover); }
+.post-content figure.post-nametag .card--nametag			{ position: relative; width: 100%; padding: 6px; background-color: var(--white); border-radius: 12px; box-shadow: 0 6px 12px -5px rgba(24, 25, 31, 0.2), 0 2px 4px rgba(24, 25, 31, 0.1); overflow: hidden; border: 1px solid rgba(24, 25, 31, 0.12); }
+.post-content figure.post-nametag .nametag-inner			{ display: flex; flex-direction: column; border-radius: 8px; overflow: hidden; background-color: var(--white); }
+.post-content figure.post-nametag .nametag-head				{ background-color: #d32f2f; color: var(--white); text-align: center; padding: 12px 8px 9px; }
+.post-content figure.post-nametag .nametag-hello			{ font-family: var(--font-display); font-size: 26px; font-weight: 900; letter-spacing: 0.02em; line-height: 0.95; text-transform: uppercase; color: var(--white); margin: 0 0 3px; }
+.post-content figure.post-nametag .nametag-sub				{ font-family: var(--font-primary); font-size: 11px; font-weight: 500; letter-spacing: 0.02em; color: rgba(255, 255, 255, 0.95); margin: 0; }
+.post-content figure.post-nametag .nametag-field			{ background-color: var(--white); border: 2px solid #d32f2f; border-top: none; border-radius: 0 0 6px 6px; padding: 14px 10px 12px; text-align: center; min-height: 74px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; }
+.post-content figure.post-nametag .nametag-name				{ font-family: var(--font-handwriting-1, var(--font-serif)); font-size: 19px; font-weight: 700; line-height: 1.15; color: var(--black); margin: 0; }
+.post-content figure.post-nametag .nametag-handle			{ font-family: var(--font-display); font-size: 8.5px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--paper-ink-soft); }
+.post-content figure.post-nametag figcaption				{ position: static; left: auto; right: auto; bottom: auto; font-family: var(--font-serif); font-style: italic; font-size: 11.5px; font-weight: 500; line-height: 1.3; color: var(--gray-700); text-align: center; padding: 8px 4px 2px; }
+
 @media (max-width: 680px) {
-	.post-content figure.post-nametag							{ float: none; width: 200px; margin: 0 auto 18px; transform: none; }
+	.post-content figure.post-nametag				{ float: none; width: 200px; margin: 0 auto 18px; transform: none; }
 }
 
 

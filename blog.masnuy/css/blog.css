@@ -69,14 +69,23 @@ body.list .section--blog-post:has(.post-single)				{ padding: 56px 30px 100px 11
 body.list .blog-layout:has(.post-single) .blog-sidebar			{ display: none; }
 body.list .blog-layout:has(.post-single)				{ grid-template-columns: 1fr; }
 
-/* ============ HELLO MY NAME IS NAMETAG (flex layout inside .post-content) ============ */
-.post-content:has(figure.post-nametag)					{ display: flex; flex-wrap: wrap; align-items: flex-start; gap: 20px 28px; }
-.post-content:has(figure.post-nametag) > *				{ flex: 1 1 100%; min-width: 0; }
-.post-content figure.post-nametag					{ flex: 0 0 220px; max-width: 220px; margin: 0; padding: 8px 8px 10px; background-color: var(--white); border: 1px solid rgba(24, 25, 31, 0.14); border-radius: 3px; box-shadow: var(--shadow-soft); transform: rotate(-1.6deg); transition: transform 0.18s ease; position: relative; order: 1; }
-.post-content figure.post-nametag:nth-of-type(odd),
-.post-content figure.post-nametag:nth-of-type(even)			{ transform: rotate(-1.6deg); }
-.post-content figure.post-nametag:hover					{ transform: rotate(0deg) translateY(-3px); box-shadow: var(--shadow-card-hover); }
-.post-content figure.post-nametag .card--nametag			{ position: relative; width: 100%; padding: 6px; background-color: var(--white); border-radius: 12px; box-shadow: 0 6px 12px -5px rgba(24, 25, 31, 0.2), 0 2px 4px rgba(24, 25, 31, 0.1); overflow: hidden; border: 1px solid rgba(24, 25, 31, 0.12); }
+/* ============ HELLO MY NAME IS NAMETAG (row layout inside .post-content) ============ */
+.post-content .post-nametag-row					{ display: flex; align-items: flex-start; gap: 28px; margin-bottom: 20px; }
+.post-content .post-nametag-row .post-nametag				{ flex: 0 0 220px; max-width: 220px; margin: 0; padding: 0; background: none; border: none; border-radius: 0; box-shadow: none; transform: none; transition: none; position: static; }
+.post-content .post-nametag-row .post-nametag:hover			{ transform: none; box-shadow: none; }
+.post-content .post-nametag-row .post-nametag:nth-of-type(odd),
+.post-content .post-nametag-row .post-nametag:nth-of-type(even)		{ transform: none; }
+.post-content .post-nametag-row .post-nametag-body			{ flex: 1 1 auto; min-width: 0; }
+.post-content .post-nametag-row .post-nametag-body > *:first-child		{ margin-top: 0; }
+.post-content .post-nametag-row .post-nametag-body > *:last-child		{ margin-bottom: 0; }
+
+/* caption stays plain */
+.post-content figure.post-nametag figcaption				{ position: static; left: auto; right: auto; bottom: auto; font-family: var(--font-serif); font-style: italic; font-size: 11.5px; font-weight: 500; line-height: 1.3; color: var(--gray-700); text-align: center; padding: 8px 4px 2px; }
+
+/* sticker card: static tilt, soft spread shadow, no hover movement */
+.post-content figure.post-nametag .card--nametag			{ position: relative; width: 100%; padding: 6px; background-color: var(--white); border-radius: 12px; border: 1px solid rgba(24, 25, 31, 0.12); overflow: hidden; transform: rotate(-1.6deg); box-shadow: 1px 1px 1px rgba(24, 25, 31, 0.01), 0 6px 1px -4px rgba(24, 25, 31, 0.01), 0 11px 6px -12px rgba(24, 25, 31, 0.06); transition: none; }
+.post-content figure.post-nametag .card--nametag:hover			{ transform: rotate(-1.6deg); box-shadow: 1px 1px 1px rgba(24, 25, 31, 0.01), 0 6px 1px -4px rgba(24, 25, 31, 0.01), 0 11px 6px -12px rgba(24, 25, 31, 0.06); }
+
 .post-content figure.post-nametag .nametag-inner			{ display: flex; flex-direction: column; border-radius: 8px; overflow: hidden; background-color: var(--white); }
 .post-content figure.post-nametag .nametag-head				{ background-color: #d32f2f; color: var(--white); text-align: center; padding: 12px 8px 9px; }
 .post-content figure.post-nametag .nametag-hello			{ font-family: var(--font-display); font-size: 26px; font-weight: 900; letter-spacing: 0.02em; line-height: 0.95; text-transform: uppercase; color: var(--white); margin: 0 0 3px; }
@@ -84,22 +93,13 @@ body.list .blog-layout:has(.post-single)				{ grid-template-columns: 1fr; }
 .post-content figure.post-nametag .nametag-field			{ background-color: var(--white); border: 2px solid #d32f2f; border-top: none; border-radius: 0 0 6px 6px; padding: 14px 10px 12px; text-align: center; min-height: 74px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; }
 .post-content figure.post-nametag .nametag-name				{ font-family: var(--font-handwriting-1, var(--font-serif)); font-size: 19px; font-weight: 700; line-height: 1.15; color: var(--black); margin: 0; }
 .post-content figure.post-nametag .nametag-handle			{ font-family: var(--font-display); font-size: 8.5px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--paper-ink-soft); }
-.post-content figure.post-nametag figcaption				{ position: static; left: auto; right: auto; bottom: auto; font-family: var(--font-serif); font-style: italic; font-size: 11.5px; font-weight: 500; line-height: 1.3; color: var(--gray-700); text-align: center; padding: 8px 4px 2px; }
 
-/* Put the nametag on the right side of the flex row */
-.post-content figure.post-nametag ~ *					{ flex: 1 1 calc(100% - 248px); }
-.post-content figure.post-nametag + *					{ flex: 1 1 calc(100% - 248px); }
-.post-content figure.post-nametag ~ p,
-.post-content figure.post-nametag ~ h2,
-.post-content figure.post-nametag ~ h3,
-.post-content figure.post-nametag ~ ul,
-.post-content figure.post-nametag ~ ol,
-.post-content figure.post-nametag ~ blockquote			{ flex: 1 1 calc(100% - 248px); }
-
-/* On small screens: drop under, full width, centered */
+/* Mobile: stack inside the row */
 @media (max-width: 680px) {
-	.post-content:has(figure.post-nametag)					{ display: block; }
-	.post-content figure.post-nametag						{ width: 200px; margin: 0 auto 18px; transform: none; }
+	.post-content .post-nametag-row					{ flex-direction: column; gap: 18px; }
+	.post-content .post-nametag-row .post-nametag			{ flex: 0 0 auto; width: 200px; max-width: 200px; margin: 0 auto; }
+	.post-content .post-nametag-row .card--nametag			{ transform: none; }
+	.post-content .post-nametag-row .card--nametag:hover		{ transform: none; }
 }
 
 

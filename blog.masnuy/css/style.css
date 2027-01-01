@@ -835,7 +835,7 @@ a.hw-text:hover										{ text-decoration: underline; }
 
 /* hello my name is nametag sticker
 -----------------------------*/
-.card--nametag										{ position: relative; padding: 6px; background-color: var(--white); border-radius: 14px; box-shadow: 0 8px 16px -6px rgba(24, 25, 31, 0.22), 0 2px 4px rgba(24, 25, 31, 0.12); overflow: hidden; transform: rotate(-2deg); transition: transform 0.18s ease, box-shadow 0.18s ease; border: 1px solid rgba(24, 25, 31, 0.14); width: 100%; max-width: 220px; }
+/* .card--nametag										{ position: relative; padding: 6px; background-color: var(--white); border-radius: 14px; box-shadow: 0 8px 16px -6px rgba(24, 25, 31, 0.22), 0 2px 4px rgba(24, 25, 31, 0.12); overflow: hidden; transform: rotate(-2deg); transition: transform 0.18s ease, box-shadow 0.18s ease; border: 1px solid rgba(24, 25, 31, 0.14); width: 100%; max-width: 220px; }
 .card--nametag:hover									{ transform: rotate(0deg) translateY(-4px); box-shadow: var(--shadow-card-hover); }
 .nametag-inner										{ display: flex; flex-direction: column; border-radius: 10px; overflow: hidden; background-color: var(--white); }
 .nametag-head										{ background-color: #d32f2f; color: var(--white); text-align: center; padding: 14px 10px 10px; }
@@ -843,7 +843,7 @@ a.hw-text:hover										{ text-decoration: underline; }
 .nametag-sub										{ font-family: var(--font-primary); font-size: 12px; font-weight: 500; letter-spacing: 0.02em; color: rgba(255, 255, 255, 0.95); margin: 0; }
 .nametag-field										{ background-color: var(--white); border: 2px solid #d32f2f; border-top: none; border-radius: 0 0 8px 8px; padding: 16px 12px 14px; text-align: center; min-height: 84px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; }
 .nametag-name										{ font-family: var(--font-handwriting-1, var(--font-serif)); font-size: 21px; font-weight: 700; line-height: 1.15; color: var(--black); margin: 0; }
-.nametag-handle										{ font-family: var(--font-display); font-size: 9px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--paper-ink-soft); }
+.nametag-handle										{ font-family: var(--font-display); font-size: 9px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--paper-ink-soft); } */
 
 /* about grids & cards
 -----------------------------*/

@@ -4,7 +4,7 @@ Author: Achmad Nur Widhiyanto
 Description: neo-brutalist masonry card kit layout
 url: https://blog.masnuy.com
 Version: 2026
-
+name: style.css
 */
 
 /* Design Tokens
@@ -927,6 +927,71 @@ a.hw-text:hover										{ text-decoration: underline; }
 #contact										{ }
 #contact .about-hero									{ padding: 0; }
 .contact-lead										{ font-family: var(--font-handwriting-1); font-size: clamp(21px, 2.5vw, 28px); line-height: 1.25; color: var(--color-text-primary); }
+
+/* Postcard Contact Form
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------*/
+.postcard-form										{ position: relative; display: flex; flex-direction: column; max-width: 700px; margin-top: 26px; background-color: var(--paper-sheet); border: var(--border-thin-dash); border-radius: 3px 3px 12px 3px; box-shadow: var(--shadow-card); overflow: hidden; }
+
+/* airmail stripe top band
+-----------------------------*/
+.postcard-stripe									{ height: 12px; width: 100%; background: repeating-linear-gradient(-45deg, var(--orange) 0 10px, var(--white) 10px 18px, var(--heading-blue) 18px 28px, var(--white) 28px 36px); border-bottom: 1px dashed rgba(24, 25, 31, 0.28); flex-shrink: 0; }
+
+/* two-column postcard body
+-----------------------------*/
+.postcard-body										{ display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 26px; padding: 24px 22px 18px; }
+
+/* left message side
+-----------------------------*/
+.postcard-message									{ display: flex; flex-direction: column; gap: 8px; }
+
+/* right address/sender side
+-----------------------------*/
+.postcard-address									{ display: flex; flex-direction: column; gap: 10px; padding-left: 22px; border-left: 1.5px dashed rgba(24, 25, 31, 0.22); position: relative; }
+
+/* labels
+-----------------------------*/
+.postcard-form label									{ font-family: var(--font-display); font-size: 10px; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gray-700); }
+
+/* inputs & textarea — pale yellow dashed like your screenshot
+-----------------------------*/
+.postcard-form input[type="text"],
+.postcard-form input[type="email"],
+.postcard-form textarea									{ width: 100%; font-family: var(--font-primary); font-size: 13.5px; font-weight: 500; color: var(--color-text-primary); padding: 9px 11px; background-color: var(--cream); border: 1px dashed rgba(24, 25, 31, 0.35); border-radius: 0; outline: none; transition: border-color 0.15s ease, background-color 0.15s ease; }
+.postcard-form textarea									{ flex: 1; min-height: 190px; resize: vertical; line-height: 28px; background-attachment: local; }
+.postcard-form input::placeholder,
+.postcard-form textarea::placeholder							{ color: var(--paper-ink-soft); font-style: italic; font-family: var(--font-serif); opacity: 0.85; }
+.postcard-form input:focus,
+.postcard-form textarea:focus								{ border-color: var(--orange); background-color: var(--daisy); }
+
+/* postage stamp + postmark cluster
+-----------------------------*/
+.postcard-stamp-wrap									{ position: relative; display: flex; align-items: center; justify-content: flex-end; gap: 8px; margin-top: auto; padding-top: 12px; min-height: 74px; }
+.postcard-stamp										{ display: inline-flex; align-items: center; gap: 5px; padding: 6px 8px; border: 1.5px solid currentColor; border-radius: 4px; outline: 1px dotted currentColor; outline-offset: -3.5px; color: rgba(249, 90, 44, 0.85); background-color: var(--white); transform: rotate(-5deg); mix-blend-mode: multiply; flex-shrink: 0; z-index: 2; }
+.postcard-stamp-text									{ display: flex; flex-direction: column; line-height: 1; text-align: left; }
+.postcard-stamp-sub									{ font-family: var(--font-display); font-size: 5.5px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 2px; white-space: nowrap; }
+.postcard-stamp-main									{ font-family: var(--font-display); font-size: 9px; font-weight: 900; letter-spacing: 0.1em; white-space: nowrap; }
+.postcard-postmark									{ color: rgba(24, 25, 31, 0.38); line-height: 0; transform: rotate(-12deg); margin-left: -14px; pointer-events: none; mix-blend-mode: multiply; flex-shrink: 0; }
+
+/* bottom send bar
+-----------------------------*/
+.postcard-foot										{ display: flex; align-items: center; justify-content: flex-end; padding: 10px 32px 36px; }
+
+/* caveatBold button
+-----------------------------*/
+.postcard-form button[type="submit"]							{ position: relative; display: inline-flex; align-items: center; gap: 4px; font-family: var(--font-quote); font-size: 30px; font-weight: 800; line-height: 1; color: var(--black); background: none; border: none; padding: 6px 14px 8px; cursor: pointer; transition: color 0.15s ease; }
+.postcard-form button[type="submit"]:hover						{ color: var(--orange); /* transform: translateX(4px); */ }
+.pen-circle										{ position: absolute; inset: -2px -10px; width: calc(100% + 20px); height: calc(100% + 4px); color: var(--orange); pointer-events: none; overflow: visible; transform: rotate(-2deg); }
+.pen-circle path									{ stroke-dasharray: 100; stroke-dashoffset: 100; transition: stroke-dashoffset 0.55s cubic-bezier(0.65, 0, 0.35, 1); }
+.postcard-form button[type="submit"]:hover .pen-circle path				{ stroke-dashoffset: 0; }
+
+/* responsive: stack columns on mobile
+-----------------------------*/
+@media (max-width: 600px) {
+	.postcard-body									{ grid-template-columns: 1fr; gap: 18px; padding: 20px 16px 14px; }
+	.postcard-address								{ padding-left: 0; padding-top: 16px; border-left: none; border-top: 1.5px dashed rgba(24, 25, 31, 0.22); }
+	.postcard-stamp-wrap								{ justify-content: flex-start; }
+	.postcard-foot									{ padding: 10px 16px 14px; }
+}
 
 /* Smaller Cards & Paper Backgrounds
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------*/

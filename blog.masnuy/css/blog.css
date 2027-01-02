@@ -70,7 +70,7 @@ body.list .blog-layout:has(.post-single) .blog-sidebar			{ display: none; }
 body.list .blog-layout:has(.post-single)				{ grid-template-columns: 1fr; }
 
 /* ============ HELLO MY NAME IS NAMETAG (row layout inside .post-content) ============ */
-.post-content .post-nametag-row					{ display: flex; align-items: flex-start; gap: 28px; margin-bottom: 20px; }
+.post-content .post-nametag-row						{ display: flex; align-items: flex-start; gap: 5%; margin: 0; }
 .post-content .post-nametag-row .post-nametag				{ flex: 0 0 220px; max-width: 220px; margin: 0; padding: 0; background: none; border: none; border-radius: 0; box-shadow: none; transform: none; transition: none; position: static; }
 .post-content .post-nametag-row .post-nametag:hover			{ transform: none; box-shadow: none; }
 .post-content .post-nametag-row .post-nametag:nth-of-type(odd),
@@ -107,12 +107,12 @@ body.list .blog-layout:has(.post-single)				{ grid-template-columns: 1fr; }
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------*/
 .post-content										{ font-size: 1.2em; line-height: 1.7; color: var(--gray-700); margin: 0 0 20px 0; /* white-space: pre-line; */ font-family: var(--font-serif2); white-space: normal; }
 .post-content > * + *									{ margin-top: 1.15em; }
-.post-content p										{ color: var(--gray-700); }
+.post-content p										{ margin: 0 0 1.5em 0; color: var(--gray-700); }
 .post-content strong									{ color: var(--color-text-primary); font-weight: 700; }
 .post-content em									{ font-family: var(--font-serif); }
 .post-content a										{ color: var(--heading-blue); font-weight: 700; text-decoration: underline; text-decoration-style: dashed; text-underline-offset: 3px; transition: color 0.14s ease; }
 .post-content a:hover									{ color: var(--orange); }
-.post-content h2									{ font-family: var(--font-display); font-size: 22px; font-weight: 800; letter-spacing: -0.015em; color: var(--color-text-primary); margin-top: 1.9em; margin-bottom: 0.4em; padding-bottom: 6px; border-bottom: 1px dashed rgba(24, 25, 31, 0.18); }
+.post-content h2									{ font-family: var(--font-display); font-size: 22px; font-weight: 800; letter-spacing: -0.015em; color: var(--color-text-primary); margin: 0 0 1.9em 0; padding-bottom: 6px; border-bottom: 1px dashed rgba(24, 25, 31, 0.18); }
 .post-content h3									{ font-family: var(--font-display); font-size: 17px; font-weight: 800; color: var(--heading-blue); margin-top: 1.6em; margin-bottom: 0.35em; }
 .post-content h4									{ font-family: var(--font-display); font-size: 15px; font-weight: 800; margin-top: 1.4em; }
 .post-content .anchor									{ margin-left: 6px; color: var(--gray-500); text-decoration: none; font-size: 0.85em; }
